@@ -17,7 +17,8 @@ ________________________________________
 •	PC2 and PC3 belong to VLAN 20 (192.168.20.0/24)<br>
 •	Switch connected to Router via a trunk port (FastEthernet0/1 on switch → GigabitEthernet0/0 on router)<br>
 •	Router subinterfaces handle VLAN routing<br>
-(Insert screenshot of your Packet Tracer setup here)<br>
+<img width="1919" height="1079" alt="image" src="https://github.com/user-attachments/assets/f3f3fd84-b2d2-4d6c-a8ee-7598a044d502" />
+
 ________________________________________
 # IP Addressing Table
 Device	VLAN	IP Address	Subnet Mask	Port/Interface<br>
@@ -87,10 +88,20 @@ Router(config-if)# no shutdown<br>
 ________________________________________
 # Output (Screenshots)
 •	VLAN configuration on the switch<br>
+<img width="1919" height="1079" alt="image" src="https://github.com/user-attachments/assets/900adb1f-6e3d-4bea-bd32-f67bfdad10e5" />
+
 •	Router subinterface configuration<br>
+<img width="1917" height="1079" alt="image" src="https://github.com/user-attachments/assets/9388462c-9df6-46e2-a028-14ed58bab0cd" />
+
 •	PC IP settings<br>
+<img width="1919" height="1079" alt="image" src="https://github.com/user-attachments/assets/d49f287b-8df4-42ae-acfe-f837d63fb64c" />
+
 •	Successful ping between PCs in different VLANs after routing<br>
+<img width="1918" height="1079" alt="image" src="https://github.com/user-attachments/assets/1fe70e9a-faa8-44da-99e0-c5df63a77b0e" />
+
 •	Successful ping between PCs in the same VLAN<br>
+<img width="1915" height="1079" alt="image" src="https://github.com/user-attachments/assets/0d499d0e-25f4-4314-87fb-9e6cb10549a5" />
+
 ________________________________________
 # Result
 Inter-VLAN routing was successfully configured using the Router-on-a-Stick method. PCs in different VLANs could communicate through the router.
