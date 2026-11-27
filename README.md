@@ -1,5 +1,4 @@
 # Ex. No: 5 Inter-VLAN Routing Using Router-on-a-Stick
-# Date:
 ________________________________________
 # Objective
 To configure Inter-VLAN routing using a single router interface with subinterfaces (Router-on-a-Stick) so that hosts in different VLANs can communicate with each other.
@@ -17,7 +16,8 @@ ________________________________________
 •	PC2 and PC3 belong to VLAN 20 (192.168.20.0/24)<br>
 •	Switch connected to Router via a trunk port (FastEthernet0/1 on switch → GigabitEthernet0/0 on router)<br>
 •	Router subinterfaces handle VLAN routing<br>
-<img width="1919" height="1079" alt="image" src="https://github.com/user-attachments/assets/f3f3fd84-b2d2-4d6c-a8ee-7598a044d502" />
+<img width="1916" height="1072" alt="Screenshot 2026-11-27 082756" src="https://github.com/user-attachments/assets/9d972c70-4127-4087-95ab-e7c393e92e18" />
+
 
 ________________________________________
 # IP Addressing Table
@@ -88,19 +88,24 @@ Router(config-if)# no shutdown<br>
 ________________________________________
 # Output (Screenshots)
 •	VLAN configuration on the switch<br>
-<img width="1919" height="1079" alt="image" src="https://github.com/user-attachments/assets/900adb1f-6e3d-4bea-bd32-f67bfdad10e5" />
+<img width="1912" height="1070" alt="switch" src="https://github.com/user-attachments/assets/af2a8e52-1d21-4880-98ab-be166fd0b8fb" />
+
 
 •	Router subinterface configuration<br>
-<img width="1917" height="1079" alt="image" src="https://github.com/user-attachments/assets/9388462c-9df6-46e2-a028-14ed58bab0cd" />
+<img width="1906" height="1062" alt="Screenshot 2026-11-27 082909" src="https://github.com/user-attachments/assets/06ffbe79-86c6-4958-a557-157e5d10e531" />
+
 
 •	PC IP settings<br>
-<img width="1919" height="1079" alt="image" src="https://github.com/user-attachments/assets/d49f287b-8df4-42ae-acfe-f837d63fb64c" />
+<img width="1917" height="1062" alt="router" src="https://github.com/user-attachments/assets/4c0b8b2f-0015-44a0-9eef-7b2cb72320a4" />
+
 
 •	Successful ping between PCs in different VLANs after routing<br>
-<img width="1918" height="1079" alt="image" src="https://github.com/user-attachments/assets/1fe70e9a-faa8-44da-99e0-c5df63a77b0e" />
+<img width="1917" height="1071" alt="Screenshot 2026-11-27 083046" src="https://github.com/user-attachments/assets/42fd2c47-13ab-49ca-bcf7-7913d3d79818" />
+
 
 •	Successful ping between PCs in the same VLAN<br>
-<img width="1915" height="1079" alt="image" src="https://github.com/user-attachments/assets/0d499d0e-25f4-4314-87fb-9e6cb10549a5" />
+<img width="1917" height="1077" alt="Screenshot 2026-11-27 083134" src="https://github.com/user-attachments/assets/446e4a7f-2ada-40c6-aad5-c8546a65d88d" />
+
 
 ________________________________________
 # Result
